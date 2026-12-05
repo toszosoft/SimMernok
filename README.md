@@ -40,6 +40,7 @@ A spotter előre felvett hangjai (pl. „Autó balról!”, zászlók) API-kulcs
 - Az API használata **felhasználás alapján fizetős**: annyit fizetsz, amennyit a program ténylegesen használ. Ez **nem azonos a ChatGPT-előfizetéssel** – a ChatGPT Plus nem tartalmaz API-keretet.
 - Az egyenleget előre töltöd fel az OpenAI-fiókodban; a díjat az OpenAI vonja le, a SimMérnök nem kezel pénzt.
 - Javasolt **havi költségkeretet** beállítani (Limits / Usage limits), így biztosan nem lépheted túl a szándékolt összeget.
+- A tényleges költség a felhasználástól függ. Kalkulációink alapján a jelenlegi működésben átlag heti 6 óra játékkal nagyából havi 2-3 dollár lehet az api költség "fogyasztása". Minél több egyedi kérdés és beszélgetés kezdeményezés érkezik az AI api felé, annál nagyobb költséggel lehet számolni.
 
 ### Hogyan készítsd el?
 
