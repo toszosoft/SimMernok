@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="SimMérnök logó" width="140">
+</p>
+
 # SimMérnök
 
 Magyar nyelvű AI versenymérnök és spotter autóverseny-szimulátorokhoz.
