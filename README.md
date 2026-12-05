@@ -58,6 +58,13 @@ A program nincs digitálisan aláírva, ezért a Windows első indításkor figy
 
 A program indításkor és futás közben ellenőrzi, van-e új verzió. Ha van, a frissítés kötelező: egy kattintással letölti és újraindul. Frissítés nélkül a szimulátor-kapcsolat és az AI-mérnök nem működik.
 
+## Fontos tudnivalók
+
+- **A szimulátort nem módosítja.** A SimMérnök kizárólag olvassa a szimulátor által a külső programok számára elérhetővé tett telemetria-adatokat. A játék fájljaihoz, beállításaihoz és működéséhez nem nyúl, és semmilyen módon nem avatkozik bele a versenybe.
+- **Neveket nem használ.** A program sem a rádióüzenetekben, sem a mesterséges intelligencia felé küldött adatokban nem használja más versenyzők, így az ellenfelek nevét sem. Az ellenfeleket kizárólag a helyezésük vagy az autójuk alapján azonosítja.
+- **Mesterséges intelligencia által generált hang.** A versenymérnök és a spotter hangját mesterséges intelligencia állítja elő; a rádióban hallható hang nem egy valódi személy hangja.
+- **Folyamatos fejlesztés.** A SimMérnök jelenleg is aktív fejlesztés alatt áll. Emiatt előfordulhat, hogy egyes funkciók egy-egy frissítés után átmenetileg nem, vagy a korábbitól eltérően működnek, és nem garantálható, hogy minden funkció a jövőben is változatlan formában elérhető marad. A felmerülő hibákat a következő frissítések igyekeznek mielőbb javítani.
+
 ## Adatkezelés
 
 Az AI-funkciókhoz a program a verseny adatait (pl. köridők, helyezések, üzemanyag, ellenfelek iRatingje – nevek nélkül) és a Push-to-Talk hangfelvételt az OpenAI-nak küldi el feldolgozásra, a saját API-kulcsoddal. Más szolgáltatásnak adatot nem továbbít.
