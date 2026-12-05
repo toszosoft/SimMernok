@@ -1,6 +1,10 @@
 # SimMérnök
 
-Magyar nyelvű AI versenymérnök és spotter az **iRacing**hez.
+Magyar nyelvű AI versenymérnök és spotter autóverseny szimulátorokhoz.
+Szimulátorok:
+- **iRacing**
+- Le mans Ultimate (fejlesztés alatt)
+- Assetto Corsa Competizione (fejlesztés alatt)
 
 A SimMérnök a verseny alatt rádión beszél hozzád: spotterként jelzi a melletted haladó autókat, a zászlókat és a veszélyes helyzeteket, mérnökként pedig az üzemanyagról, a stratégiáról, a gumikról, a köridőkről és az ellenfelekről. Push-to-Talk gombbal kérdezhetsz is tőle.
 
