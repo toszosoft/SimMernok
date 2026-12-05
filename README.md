@@ -1,9 +1,11 @@
 # SimMérnök
 
-Magyar nyelvű AI versenymérnök és spotter autóverseny szimulátorokhoz.
-Szimulátorok:
+Magyar nyelvű AI versenymérnök és spotter autóverseny-szimulátorokhoz.
+
+Támogatott szimulátorok:
+
 - **iRacing**
-- Le mans Ultimate (fejlesztés alatt)
+- Le Mans Ultimate (fejlesztés alatt)
 - Assetto Corsa Competizione (fejlesztés alatt)
 
 A SimMérnök a verseny alatt rádión beszél hozzád: spotterként jelzi a melletted haladó autókat, a zászlókat és a veszélyes helyzeteket, mérnökként pedig az üzemanyagról, a stratégiáról, a gumikról, a köridőkről és az ellenfelekről. Push-to-Talk gombbal kérdezhetsz is tőle.
@@ -12,11 +14,41 @@ A SimMérnök a verseny alatt rádión beszél hozzád: spotterként jelzi a mel
 
 A legfrissebb verzió a **[Releases](../../releases/latest)** oldalon érhető el: töltsd le a `SimMernok.exe` fájlt, és indítsd el. Telepítés nem szükséges.
 
+A kiadás mellett található `SimMernok.exe.sha256` fájlt nem kell letölteni: ezzel a program automatikus frissítője ellenőrzi, hogy a letöltött új verzió hibátlan-e.
+
 ## Követelmények
 
 - Windows 10 vagy 11 (64 bites)
-- iRacing
-- Saját **OpenAI API-kulcs** (platform.openai.com) – a program az AI-mérnökhöz és a hanghoz használja; a kulcsot titkosítva, csak a saját gépeden tárolja
+- iRacing (jelenleg ez a támogatott szimulátor)
+- Saját **OpenAI API-kulcs** – lásd lent
+
+## OpenAI API-kulcs
+
+### Miért kell?
+
+A SimMérnök mérnöki üzeneteit, a hangját és a Push-to-Talk kérdések megértését az OpenAI mesterséges intelligenciája adja. A program ehhez a **saját API-kulcsodat** használja: az AI-szolgáltatást közvetlenül te veszed igénybe az OpenAI-tól, a programon keresztül.
+
+A spotter előre felvett hangjai (pl. „Autó balról!”, zászlók) API-kulcs nélkül is működnek, de a mérnök beszéde, a stratégiai tanácsok és a kérdezés nem.
+
+### Hogyan működik, mennyibe kerül?
+
+- Az API használata **felhasználás alapján fizetős**: annyit fizetsz, amennyit a program ténylegesen használ. Ez **nem azonos a ChatGPT-előfizetéssel** – a ChatGPT Plus nem tartalmaz API-keretet.
+- Az egyenleget előre töltöd fel az OpenAI-fiókodban; a díjat az OpenAI vonja le, a SimMérnök nem kezel pénzt.
+- Javasolt **havi költségkeretet** beállítani (Limits / Usage limits), így biztosan nem lépheted túl a szándékolt összeget.
+
+### Hogyan készítsd el?
+
+1. Lépj be vagy regisztrálj a **[platform.openai.com](https://platform.openai.com)** oldalon.
+2. A **Billing** menüben adj meg fizetési módot, és tölts fel egyenleget.
+3. Az **API keys** menüben kattints a **Create new secret key** gombra. Lejáratnál érdemes hosszabb időt vagy lejárat nélküli kulcsot választani – lejárt kulccsal a program nem tud kapcsolódni.
+4. **Másold ki a kulcsot** – csak egyszer jelenik meg.
+5. A SimMérnökben az **Általános** oldalon illeszd be az **API kulcs** mezőbe, és kattints a **Mentés** gombra. Ha minden rendben, az *AI kapcsolat* állapota **Csatlakoztatva** lesz.
+
+### Biztonság
+
+- A kulcsot a program **titkosítva, csak a saját gépeden** tárolja (a Windows beépített adatvédelmével); csak a te Windows-felhasználód tudja visszafejteni.
+- A kulcs kizárólag az OpenAI felé megy, más szervernek a program nem küldi el.
+- A kulcsot ne oszd meg senkivel. Ha mégis kikerülne, a platform.openai.com oldalon egy kattintással visszavonhatod, és újat készíthetsz.
 
 ## Első indítás
 
@@ -24,7 +56,7 @@ A program nincs digitálisan aláírva, ezért a Windows első indításkor figy
 
 ## Frissítések
 
-A program indításkor és futás közben ellenőrzi, van-e új verzió. Ha van, a frissítés kötelező: egy kattintással letölti és újraindul. Frissítés nélkül az iRacing-kapcsolat és az AI-mérnök nem működik.
+A program indításkor és futás közben ellenőrzi, van-e új verzió. Ha van, a frissítés kötelező: egy kattintással letölti és újraindul. Frissítés nélkül a szimulátor-kapcsolat és az AI-mérnök nem működik.
 
 ## Adatkezelés
 
@@ -32,4 +64,4 @@ Az AI-funkciókhoz a program a verseny adatait (pl. köridők, helyezések, üze
 
 ## Jogi nyilatkozat
 
-A SimMérnök független program, nem áll kapcsolatban az iRacing.com Motorsport Simulations LLC-vel, és nem támogatja azt. Az iRacing név a jogtulajdonosáé. A program „ahogy van” alapon, garancia nélkül érhető el.
+A SimMérnök független program, nem áll kapcsolatban az említett szimulátorok fejlesztőivel (pl. iRacing.com Motorsport Simulations LLC), és azok nem támogatják. A szimulátorok nevei a jogtulajdonosaikéi. A program „ahogy van” alapon, garancia nélkül érhető el.
