@@ -62,6 +62,18 @@ A program indításkor és futás közben ellenőrzi, van-e új verzió. Ha van,
 
 Az AI-funkciókhoz a program a verseny adatait (pl. köridők, helyezések, üzemanyag, ellenfelek iRatingje – nevek nélkül) és a Push-to-Talk hangfelvételt az OpenAI-nak küldi el feldolgozásra, a saját API-kulcsoddal. Más szolgáltatásnak adatot nem továbbít.
 
+## Felhasznált külső komponensek
+
+A program a következő nyílt forráskódú NuGet-csomagokat használja:
+
+| Csomag | Verzió | Mire használja | Licenc |
+|---|---|---|---|
+| [NAudio](https://github.com/naudio/NAudio) | 2.4.0 | hanglejátszás, mikrofonfelvétel (Push-to-Talk), rádióeffekt | MIT |
+| [SharpDX.DirectInput](https://github.com/sharpdx/SharpDX) | 4.2.0 | kormány- és gombdoboz-gombok olvasása (PTT, némítás) | MIT |
+| [YamlDotNet](https://github.com/aaubry/YamlDotNet) | 16.3.0 | a szimulátor session-adatainak beolvasása | MIT |
+
+A `SimMernok.exe` tartalmazza a [.NET 8](https://github.com/dotnet/runtime) futtatókörnyezetet is (MIT licenc), ezért nem kell külön telepíteni. A szimulátor telemetriáját a program saját kóddal olvassa.
+
 ## Jogi nyilatkozat
 
 A SimMérnök független program, nem áll kapcsolatban az említett szimulátorok fejlesztőivel (pl. iRacing.com Motorsport Simulations LLC), és azok nem támogatják. A szimulátorok nevei a jogtulajdonosaikéi. A program „ahogy van” alapon, garancia nélkül érhető el.
