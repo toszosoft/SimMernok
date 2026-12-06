@@ -4,7 +4,7 @@
 
 # SimMérnök
 
-Magyar nyelvű AI versenymérnök és spotter autóverseny-szimulátorokhoz.
+A SimMérnök egy magyar nyelvű, autóverseny-szimulátorokhoz fejlesztett, mesterséges intelligenciával támogatott virtuális versenymérnök és spotter alkalmazás, amelynek célja, hogy még valósághűbbé és élvezetesebbé tegye a szimulátoros versenyzést.
 
 Támogatott szimulátorok:
 
