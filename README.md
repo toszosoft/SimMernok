@@ -85,7 +85,7 @@ A program indításkor és futás közben ellenőrzi, van-e új verzió. Ha van,
 
 ## Adatkezelés
 
-Az AI-funkciókhoz a program a verseny adatait (pl. köridők, helyezések, üzemanyag, nevek nélkül) és a Push-to-Talk hangfelvételt az OpenAI-nak küldi el feldolgozásra, a saját API-kulcsoddal. Más szolgáltatásnak adatot nem továbbít.
+Az AI-funkciókhoz a program a verseny adatait (pl. köridők, helyezések, üzemanyag, ellenfelek iRatingje – nevek nélkül) és a Push-to-Talk hangfelvételt az OpenAI-nak küldi el feldolgozásra, a saját API-kulcsoddal. Más szolgáltatásnak adatot nem továbbít.
 
 ## Felhasznált külső komponensek
 
@@ -98,6 +98,8 @@ A program a következő nyílt forráskódú NuGet-csomagokat használja:
 | [YamlDotNet](https://github.com/aaubry/YamlDotNet) | 16.3.0 | a szimulátor session-adatainak beolvasása | MIT |
 
 A `SimMernok.exe` tartalmazza a [.NET 8](https://github.com/dotnet/runtime) futtatókörnyezetet is (MIT licenc), ezért nem kell külön telepíteni. A szimulátor telemetriáját a program saját kóddal olvassa.
+
+A komponensek licencének teljes szövege a [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) fájlban található.
 
 ## Jogi nyilatkozat
 
