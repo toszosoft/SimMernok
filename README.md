@@ -11,9 +11,16 @@ Támogatott szimulátorok:
 - **iRacing**
 - Le Mans Ultimate (fejlesztés alatt)
 - Assetto Corsa Competizione (fejlesztés alatt)
-- További szimulátorok tervben
 
 A SimMérnök a verseny alatt rádión beszél hozzád: spotterként jelzi a melletted haladó autókat, a zászlókat és a veszélyes helyzeteket, mérnökként pedig az üzemanyagról, a stratégiáról, a gumikról, a köridőkről és az ellenfelekről. Push-to-Talk gombbal kérdezhetsz is tőle.
+
+## Főbb funkciók
+
+- **Spotter:** melletted haladó autók, zászlók, lassú vagy álló autók, balesetek jelzése.
+- **Versenymérnök:** üzemanyag- és boxstratégia, gumiállapot, köridők, szektoridők, az ellenfelekhez mért különbségek és biztatás.
+- **Push-to-Talk:** kérdezhetsz a mérnöktől a verseny közben.
+- **Autóbeállítás-javaslatok:** a program a pályához, az autóhoz és az aktuális körülményekhez illő beállításokat is javasol automatikusan, három változatban (agresszív, közepes, biztonsági), és a session elején megmondja, száraz vagy esőgumi kell-e.
+- **Memória:** a program megjegyzi a korábbi adatokat – időeredményeket, fogyasztást, boxidőket, beállításokat –, így az AI ezek ismeretében tud tanácsot adni.
 
 ## Letöltés
 
@@ -26,6 +33,11 @@ A kiadás mellett található `SimMernok.exe.sha256` fájlt nem kell letölteni:
 - Windows 10 vagy 11 (64 bites)
 - iRacing (jelenleg ez a támogatott szimulátor)
 - Saját **OpenAI API-kulcs** – lásd lent
+- Mikrofon a Push-to-Talk kérdésekhez – lásd lent
+
+### Mikrofon
+
+Az AI-jal való rádiókommunikációhoz **külön mikrofon** használata javasolt. Bluetooth fül- és fejhallgatóknál nem garantált, hogy a készülék egyszerre tudja kezelni a hang lejátszását és a mikrofon felvételét: ilyenkor a hangminőség romolhat, vagy a felvétel akadozhat.
 
 ## OpenAI API-kulcs
 
@@ -33,14 +45,13 @@ A kiadás mellett található `SimMernok.exe.sha256` fájlt nem kell letölteni:
 
 A SimMérnök mérnöki üzeneteit, a hangját és a Push-to-Talk kérdések megértését az OpenAI mesterséges intelligenciája adja. A program ehhez a **saját API-kulcsodat** használja: az AI-szolgáltatást közvetlenül te veszed igénybe az OpenAI-tól, a programon keresztül.
 
-A spotter előre felvett hangjai (pl. „Autó balról!”, zászlók) API-kulcs nélkül is működnek, de a mérnök beszéde, a stratégiai tanácsok és a kérdezés nem.
+**API-kulcs (és feltöltött OpenAI-egyenleg) nélkül csak az előre felvett spotter-hangok működnek** (pl. „Autó balról!”, zászlók). A mérnök beszéde, a stratégiai tanácsok, az autóbeállítás-javaslatok és a Push-to-Talk kérdezés ilyenkor nem érhetők el.
 
 ### Hogyan működik, mennyibe kerül?
 
 - Az API használata **felhasználás alapján fizetős**: annyit fizetsz, amennyit a program ténylegesen használ. Ez **nem azonos a ChatGPT-előfizetéssel** – a ChatGPT Plus nem tartalmaz API-keretet.
 - Az egyenleget előre töltöd fel az OpenAI-fiókodban; a díjat az OpenAI vonja le, a SimMérnök nem kezel pénzt.
 - Javasolt **havi költségkeretet** beállítani (Limits / Usage limits), így biztosan nem lépheted túl a szándékolt összeget.
-- A tényleges költség a felhasználástól függ. Kalkulációink alapján a jelenlegi működésben átlag heti 6 óra játékkal nagyából havi 2-3 dollár lehet az api költség "fogyasztása". Minél több egyedi kérdés és beszélgetés kezdeményezés érkezik az AI api felé, annál nagyobb költséggel lehet számolni.
 
 ### Hogyan készítsd el?
 
