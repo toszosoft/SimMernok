@@ -85,7 +85,7 @@ A program indításkor és futás közben ellenőrzi, van-e új verzió. Ha van,
 
 ## Adatkezelés
 
-Az AI-funkciókhoz a program a verseny adatait (pl. köridők, helyezések, üzemanyag, ellenfelek iRatingje – nevek nélkül) és a Push-to-Talk hangfelvételt az OpenAI-nak küldi el feldolgozásra, a saját API-kulcsoddal. Más szolgáltatásnak adatot nem továbbít.
+Az AI-funkciókhoz a program a verseny adatait (pl. köridők, helyezések, üzemanyag, nevek nélkül) és a Push-to-Talk hangfelvételt az OpenAI-nak küldi el feldolgozásra, a saját API-kulcsoddal. Más szolgáltatásnak adatot nem továbbít.
 
 ## Felhasznált külső komponensek
 
