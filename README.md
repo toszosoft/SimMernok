@@ -9,8 +9,7 @@ A SimMérnök egy magyar nyelvű, autóverseny-szimulátorokhoz fejlesztett, mes
 Támogatott szimulátorok:
 
 - **iRacing**
-- Le Mans Ultimate (fejlesztés alatt)
-- Assetto Corsa Competizione (fejlesztés alatt)
+- További szimulátorok fejlesztés alatt
 
 A SimMérnök a verseny alatt rádión beszél hozzád: spotterként jelzi a melletted haladó autókat, a zászlókat és a veszélyes helyzeteket, mérnökként pedig az üzemanyagról, a stratégiáról, a gumikról, a köridőkről és az ellenfelekről. Push-to-Talk gombbal kérdezhetsz is tőle.
 
