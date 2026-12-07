@@ -74,6 +74,7 @@ A program nincs digitálisan aláírva, ezért a Windows első indításkor figy
 ## Frissítések
 
 A program indításkor és futás közben ellenőrzi, van-e új verzió. Ha van, a frissítés kötelező: egy kattintással letölti és újraindul. Frissítés nélkül a szimulátor-kapcsolat és az AI-mérnök nem működik.
+A fejlesztéssel kapcsolatos további információk, segítség kérés a program Discord csatornáján elérhetők: https://discord.gg/XKZnbdumE
 
 ## Fontos tudnivalók
 
