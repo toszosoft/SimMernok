@@ -50,8 +50,8 @@ A SimMérnök mérnöki üzeneteit, a hangját és a Push-to-Talk kérdések meg
 
 - Az API használata **felhasználás alapján fizetős**: annyit fizetsz, amennyit a program ténylegesen használ. Ez **nem azonos a ChatGPT-előfizetéssel** – a ChatGPT Plus nem tartalmaz API-keretet.
 - **Tájékoztató költség:** átlagosan heti 6 óra játékkal, normál beállításokon a havi költség az **Általános** oldalon választott hangmodelltől függ:
-  - **Új kis modell** (alapbeállítás): kb. havi **2–3 dollár** 40 óra játékkal számolva
-  - **Új nagy modell** (szebb kiejtés): kb. havi **6–10 dollár** 40 óra játékkal számolva
+  - **Új kis modell** (alapbeállítás): kb. havi **2–3 dollár** 26 óra játékkal számolva
+  - **Új nagy modell** (szebb kiejtés): kb. havi **6–10 dollár** 26 óra játékkal számolva
 
   Ezek becsült összegek, a tényleges költség a használattól függ: a sok egyedi kérdés és válasz (Push-to-Talk) növeli.
 - Az egyenleget előre töltöd fel az OpenAI-fiókodban; a díjat az OpenAI vonja le, a SimMérnök nem kezel pénzt.
