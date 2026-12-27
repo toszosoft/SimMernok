@@ -57,6 +57,8 @@ A SimMérnök mérnöki üzeneteit, a hangját és a Push-to-Talk kérdések meg
 - Az egyenleget előre töltöd fel az OpenAI-fiókodban; a díjat az OpenAI vonja le, a SimMérnök nem kezel pénzt.
 - Javasolt **havi költségkeretet** beállítani (Limits / Usage limits), így biztosan nem lépheted túl a szándékolt összeget.
 
+> **⚠️ Fontos:** az OpenAI API-t mindenki a saját felelősségére használja. Az említett költségek csak becsült értékek, a tényleges költség ezeknél sokkal több, de kevesebb is lehet. Mindig figyelj oda a költségeidre, és állíts be költési limitet az OpenAI-fiókodban!
+
 ### Hogyan készítsd el?
 
 1. Lépj be vagy regisztrálj a **[platform.openai.com](https://platform.openai.com)** oldalon.
