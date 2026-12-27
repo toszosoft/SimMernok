@@ -110,3 +110,11 @@ A komponensek licencének teljes szövege a [THIRD-PARTY-NOTICES.txt](THIRD-PART
 ## Jogi nyilatkozat
 
 A SimMérnök független program, nem áll kapcsolatban az említett szimulátorok fejlesztőivel (pl. iRacing.com Motorsport Simulations LLC), és azok nem támogatják. A szimulátorok nevei a jogtulajdonosaikéi. A program „ahogy van” alapon, garancia nélkül érhető el.
+
+## Felelősségkorlátozó nyilatkozat
+
+A szoftver jelenlegi állapotában („AS IS”), kifejezett vagy hallgatólagos garanciák nélkül kerül rendelkezésre bocsátásra.
+
+A felhasználó a szoftvert saját felelősségére használja. A fejlesztő nem garantálja a program hibamentes működését, folyamatos elérhetőségét, illetve a szolgáltatott információk és mesterséges intelligencia által generált javaslatok pontosságát.
+
+A fejlesztő az alkalmazandó jogszabályok által megengedett mértékben nem vállal felelősséget a program használatából eredő károkért, adatvesztésért, versenyeredményekért vagy harmadik fél szolgáltatásainak használatából eredő költségekért.
