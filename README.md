@@ -58,6 +58,8 @@ A SimMérnök mérnöki üzeneteit, a hangját és a Push-to-Talk kérdések meg
 - Javasolt **havi költségkeretet** beállítani (Limits / Usage limits), így biztosan nem lépheted túl a szándékolt összeget.
 
 > **⚠️ Fontos:** az OpenAI API-t mindenki a saját felelősségére használja. Az említett költségek csak becsült értékek, a tényleges költség ezeknél sokkal több, de kevesebb is lehet. Mindig figyelj oda a költségeidre, és állíts be költési limitet az OpenAI-fiókodban!
+>
+> Javasolt az OpenAI-fiókban havi költségkeretet, költségfigyelmeztetést és – amennyiben elérhető – tényleges költési korlátot beállítani. A költségfigyelmeztetések önmagukban nem akadályozzák meg a további API-hívásokat, és a költési korlát érvényesítése is késhet. A felhasználó felelőssége az API-használat és a kapcsolódó költségek rendszeres ellenőrzése.
 
 ### Hogyan készítsd el?
 
@@ -118,3 +120,11 @@ A szoftver jelenlegi állapotában („AS IS”), kifejezett vagy hallgatólagos
 A felhasználó a szoftvert saját felelősségére használja. A fejlesztő nem garantálja a program hibamentes működését, folyamatos elérhetőségét, illetve a szolgáltatott információk és mesterséges intelligencia által generált javaslatok pontosságát.
 
 A fejlesztő az alkalmazandó jogszabályok által megengedett mértékben nem vállal felelősséget a program használatából eredő károkért, adatvesztésért, versenyeredményekért vagy harmadik fél szolgáltatásainak használatából eredő költségekért.
+
+A mesterséges intelligencia által generált információk, stratégiai és autóbeállítási javaslatok pontatlanok vagy hibásak lehetnek. A felhasználó saját belátása szerint dönt azok alkalmazásáról.
+
+A SimMérnök kizárólag szimulátoros használatra készült, valós gépjárművek vezetéséhez, versenyzéshez vagy biztonságkritikus döntések meghozatalához nem használható.
+
+A fejlesztő nem garantálja a külső szolgáltatások és szimulátorok jövőbeli kompatibilitását, elérhetőségét, változatlan működését vagy árazását.
+
+A jelen nyilatkozat nem korlátozza azokat a jogokat és felelősségi kötelezettségeket, amelyek az alkalmazandó jogszabályok alapján nem zárhatók ki.
